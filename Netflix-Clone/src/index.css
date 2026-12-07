@@ -1,1 +1,13 @@
 @import "tailwindcss";
+
+@theme {
+    --color-dark: #141414;
+}
+
+#root {
+    background-color: var(--color-dark);
+    color: white;
+    min-height: 100vh;
+    width: 100%;
+    overflow-x: hidden;
+}
