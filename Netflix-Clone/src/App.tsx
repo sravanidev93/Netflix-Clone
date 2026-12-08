@@ -12,9 +12,6 @@ function AppRouter() {
       <Route path="/login" element={"Login"} errorElement={<ErrorBoundary />} />
       <Route path="/browse" element={<Layout />} errorElement={<ErrorBoundary />}>
         <Route index element={<Browse />} />
-        <Route path="genre" element={"Genres"} />
-        <Route path="genre/movies" element={"Movies"} />
-
       </Route>
       <Route path="/latest" element={<Layout />} errorElement={<ErrorBoundary />}>
         <Route index element={"New and Popular"}></Route>

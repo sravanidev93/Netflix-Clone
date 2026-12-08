@@ -14,10 +14,10 @@ export default function Header() {
                         <NavLink className={isActiveLink} to="/browse">Home</NavLink>
                     </li>
                     <li>
-                        <NavLink className={isActiveLink} to="/browse/genre">TV Shows</NavLink>
+                        <NavLink className={isActiveLink} to="/">TV Shows</NavLink>
                     </li>
                     <li>
-                        <NavLink className={isActiveLink} to="/browse/genre/movies">Movies</NavLink>
+                        <NavLink className={isActiveLink} to="/login">Movies</NavLink>
                     </li>
 
                     <li>
