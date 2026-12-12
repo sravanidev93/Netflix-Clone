@@ -1,9 +1,9 @@
 import { useState, useEffect, useRef } from "react";
 import { fetchData } from "../common/api";
 import type { MovieResponse, MovieResult } from "../common/api";
-import { getImageUrl } from "../common/utils";
 import { ChevronLeftIcon, ChevronRightIcon } from "@heroicons/react/16/solid";
 import PaginationIndicator from "./pagination-indicator";
+import MovieCard from "./movie-cards";
 
 type RowProp = {
     endpoint: string;
@@ -26,7 +26,6 @@ export default function ContentRows({ endpoint, title }: RowProp) {
     useEffect(() => {
         fetchMovieData();
     }, [endpoint]);
-    console.log(movieData);
 
     useEffect(() => {
         const calculatePages = () => {
@@ -93,14 +92,8 @@ export default function ContentRows({ endpoint, title }: RowProp) {
                 >
                     {
                         movieData.map((movie) => {
-                            const { id, title, poster_path, release_date } = movie;
-                            return <section key={id} className="shrink-0 w-50 ">
-                                <section className="w-full aspect-2/3 rounded-md overflow-hidden">
-                                    <img src={getImageUrl(poster_path)} className="size-full object-cover hover:scale-105 transition-transform duration-300" />
-                                </section>
-                                <h3 className="line-clamp-1 md:line-clamp-2 mt-1">{title}</h3>
-                                <p className="text-shadow-2xs font-sans text-amber-300 mt-1">{release_date}</p>
-                            </section>
+                            const { id} = movie;
+                            return <MovieCard data={movie} key={id}/>
                         })
                     }
                 </section>
