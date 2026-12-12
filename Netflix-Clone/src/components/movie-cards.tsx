@@ -5,7 +5,6 @@ import Modal from "./movie-preview";
 import YouTube from "react-youtube";
 import type { YouTubeProps } from 'react-youtube';
 import type { VideoResponse, VideoResult } from "../common/api";
-import { ENDPOINT } from "../common/requests";
 type MovieCardProps = {
     data: MovieResult;
 }
