@@ -5,6 +5,7 @@ import { ChevronLeftIcon, ChevronRightIcon } from "@heroicons/react/16/solid";
 import PaginationIndicator from "./pagination-indicator";
 import MovieCard from "./movie-cards";
 
+
 type RowProp = {
     endpoint: string;
     title: string;
