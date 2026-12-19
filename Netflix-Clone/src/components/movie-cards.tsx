@@ -24,7 +24,7 @@ export default function MovieCard({ data }: MovieCardProps) {
     console.log("mouse enter happened ", title);
     let calculatedPosition = movieCardRef.current?.getBoundingClientRect();
     let top = (calculatedPosition?.top ?? 0 )- 50;
-    let left = calculatedPosition?.left ??0 ;
+    let left = (calculatedPosition?.left ??0 )-50;
     //if left exceeds containers left move>>
     if (left < 0) {
       left = calculatedPosition?.left ?? 0;
