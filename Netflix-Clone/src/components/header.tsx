@@ -7,7 +7,7 @@ export default function Header() {
             <section className="h-12">
                 <Link to="/browse">
                     <img src={netflixLogo} alt="Netflix logo" className="h-full w-full object-contain" /></Link>
-            </section>
+            </section>     
             <section className="text-sm font-thin text-gray-300">
                 <ul className="flex gap-4">
                     <li>
